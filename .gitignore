@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+.vite/
+coverage/
+storybook-static/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Env & generated config
+.env
+.env.local
+.env.*.local
+public/firebase-config.js
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
